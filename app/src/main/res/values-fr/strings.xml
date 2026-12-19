@@ -158,7 +158,7 @@ Le premier oracle affiché (la Signature galactique) est toujours l'oracle du jo
     <string name="strWavespell">ONDE ENCHANTÉE</string>
     <string name="strWaxingCrescentMoon">Premier croissant de lune</string>
     <string name="strWaxingGibbousMoon">Lune gibbeuse croissante</string>
-    <string name="strWhatsNewContent">"Version 1.0.0
+    <string name="strWhatsNewContent">"Version 1.0.1
 
 Une reconstruction complète et moderne du Calendrier Dreamspell.
 
@@ -228,5 +228,4 @@ Langues
     <string name="strMore">Plus</string>
     <string name="strSettings">Paramètres</string>
     <string name="strPsiAkashic">PSI Chrono (Akashique)</string>
-    <string name="bmcButton">Offrez-moi un café</string>
 </resources>

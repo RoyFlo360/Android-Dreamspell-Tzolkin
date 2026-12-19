@@ -52,6 +52,11 @@ public class NavigationSteps {
         assertTrue("'" + label + "' missing from More", world.isPresent(world.text(label)));
     }
 
+    @Then("the More menu does not list {string}")
+    public void moreDoesNotList(String label) {
+        assertTrue("'" + label + "' should not be in More", !world.isPresent(world.text(label)));
+    }
+
     @Then("today's kin is shown in the caption")
     public void todaysKin() {
         assertTrue(world.isPresent(world.textContains("Kin ")));

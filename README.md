@@ -5,7 +5,11 @@ Tzolkin Android app at the service of the humanity
 If you enjoy using this app, please consider supporting its development! Donations help keep the project active and cover development costs.
 
 *   **[Sponsor me on GitHub Sponsors](https://github.com/sponsors/RoyFlo360)**
-*   **[Buy Me a Coffee](buymeacoffee.com/rodrigoflores)**
+*   **[Buy Me a Coffee](https://buymeacoffee.com/rodrigoflores)**
+
+> These links live here in the repository and on external channels only. They are intentionally **not**
+> shown inside the Android app, to comply with Google Play's Payments policy (no in-app links or
+> calls to action that lead users to a payment method other than Google Play billing).
 
 ---
 

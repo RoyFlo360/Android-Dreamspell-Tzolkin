@@ -158,7 +158,7 @@ Het orakel dat als eerste wordt getoond (de Galactische Signatuur) is altijd het
     <string name="strWavespell">WAVESPELL</string>
     <string name="strWaxingCrescentMoon">Jonge maansikkel</string>
     <string name="strWaxingGibbousMoon">Wassende maan</string>
-    <string name="strWhatsNewContent">"Versie 1.0.0
+    <string name="strWhatsNewContent">"Versie 1.0.1
 
 Een volledige, moderne herbouw van de Dreamspell-kalender.
 
@@ -228,5 +228,4 @@ Talen
     <string name="strMore">Meer</string>
     <string name="strSettings">Instellingen</string>
     <string name="strPsiAkashic">PSI Chrono (Akasha)</string>
-    <string name="bmcButton">Trakteer me op een koffie</string>
 </resources>

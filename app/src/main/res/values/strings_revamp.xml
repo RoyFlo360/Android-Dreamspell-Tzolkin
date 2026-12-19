@@ -45,7 +45,6 @@
     <string name="kcPickerAdd">Add (%d)</string>
     <string name="kcClear">Clear all</string>
     <string name="kcRemove">Remove</string>
-    <string name="bmcButton">Buy me a coffee</string>
     <string name="lbContribute">If you want to contribute please write an email to otherrealitybelieved@gmail.com</string>
     <plurals name="kcResultCount">
         <item quantity="one">Combined · %d kin</item>

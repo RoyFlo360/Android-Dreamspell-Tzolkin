@@ -158,7 +158,7 @@
     <string name="strWavespell">ВОЛНОВОЙ МОДУЛЬ</string>
     <string name="strWaxingCrescentMoon">Растущий месяц</string>
     <string name="strWaxingGibbousMoon">Растущая луна</string>
-    <string name="strWhatsNewContent">"Версия 1.0.0
+    <string name="strWhatsNewContent">"Версия 1.0.1
 
 Полная современная перестройка календаря Dreamspell.
 
@@ -230,5 +230,4 @@
     <string name="strMore">Ещё</string>
     <string name="strSettings">Настройки</string>
     <string name="strPsiAkashic">ПСИ Хроно (Акаша)</string>
-    <string name="bmcButton">Купите мне кофе</string>
 </resources>

@@ -158,7 +158,7 @@
     <string name="strWavespell">波符</string>
     <string name="strWaxingCrescentMoon">娥眉月</string>
     <string name="strWaxingGibbousMoon">渐盈凸月</string>
-    <string name="strWhatsNewContent">"版本 1.0.0
+    <string name="strWhatsNewContent">"版本 1.0.1
 
 Dreamspell 日历的全面现代重建。
 
@@ -227,5 +227,4 @@ Dreamspell 日历的全面现代重建。
     <string name="strMore">更多</string>
     <string name="strSettings">设置</string>
     <string name="strPsiAkashic">PSI 时序（阿卡西）</string>
-    <string name="bmcButton">请我喝杯咖啡</string>
 </resources>
