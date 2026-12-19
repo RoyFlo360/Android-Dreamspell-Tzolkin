@@ -8,20 +8,21 @@ all logic under test is pure (`Dreamspell.kt`) or a pure parser.
 ## Run
 
 ```bash
-# Unit tests (59, ~7s, offline)
+# Unit tests (62, ~7s, offline)
 ./gradlew :app:testDebugUnitTest \
   --tests "com.imix.dreamspell_tzolkin.DreamspellMathTest" \
   --tests "com.imix.dreamspell_tzolkin.MoonPhaseNameTest" \
   --tests "com.imix.dreamspell_tzolkin.ParseRecordsTest" \
   --tests "com.imix.dreamspell_tzolkin.DayNavigationStateTest" \
   --tests "com.imix.dreamspell_tzolkin.CombineKinsTest" \
-  --tests "com.imix.dreamspell_tzolkin.RawContentEncodingTest"
+  --tests "com.imix.dreamspell_tzolkin.RawContentEncodingTest" \
+  --tests "com.imix.dreamspell_tzolkin.NoExternalPaymentLinksTest"
 
 # BDD / Gherkin (run locally — needs network on first run for Cucumber deps)
 ./gradlew :app:testDebugUnitTest --tests "com.imix.dreamspell_tzolkin.bdd.RunCucumberTest"
 ```
 
-## Unit suites (59 tests)
+## Unit suites (62 tests)
 
 | Class | Count | Covers |
 |-------|-------|--------|
@@ -31,6 +32,7 @@ all logic under test is pure (`Dreamspell.kt`) or a pure parser.
 | `CombineKinsTest` | 7 | kin combination arithmetic (260-wrap, single kin, empty list) |
 | `RawContentEncodingTest` | 4 | the shipped `res/raw*` files on disk: valid UTF-8, no BOM, no U+FFFD, every file parses, Spanish titles keep their accents |
 | `DayNavigationStateTest` | 7 | `isSameDay` + stepper state transitions (kin wrap 260→1, year Dec31→Jan1, into/out of Day-Out-of-Time) |
+| `NoExternalPaymentLinksTest` | 3 | Play Payments policy guard: no external payment links/strings/drawables (`buymeacoffee`, `bmcButton`, `ic_coffee`, …) under `app/src/main`; manifest keeps no `INTERNET` permission |
 
 ## Applicable test types → where
 

@@ -34,3 +34,4 @@ Feature: Bottom-nav and swipe navigation
     And the More menu lists "Moonphase"
     And the More menu lists "13 Moon Calendar"
     And the More menu lists "Holon"
+    And the More menu does not list "Buy me a coffee"

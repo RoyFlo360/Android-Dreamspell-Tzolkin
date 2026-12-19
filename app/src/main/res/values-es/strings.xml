@@ -158,7 +158,7 @@ El primer oráculo que se muestra (la Firma Galáctica) es siempre el oráculo d
     <string name="strWavespell">ONDA ENCANTADA</string>
     <string name="strWaxingCrescentMoon">Luna Creciente</string>
     <string name="strWaxingGibbousMoon">Luna Gibosa Creciente</string>
-    <string name="strWhatsNewContent">"Versión 1.0.0
+    <string name="strWhatsNewContent">"Versión 1.0.1
 
 Una reconstrucción completa y moderna del Calendario Dreamspell.
 
@@ -228,5 +228,4 @@ Idiomas
     <string name="strMore">Más</string>
     <string name="strSettings">Ajustes</string>
     <string name="strPsiAkashic">PSI Crono (Akáshico)</string>
-    <string name="bmcButton">Invítame un café</string>
 </resources>

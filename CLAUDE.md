@@ -90,6 +90,11 @@ Design notes live in `docs/` (`oracle_psi_design.md`, `kin_combinator_design.md`
 
 ## Gotchas
 
+- **No in-app external payment links.** Google Play's Payments policy forbids buttons, links,
+  webviews or calls to action inside the app that lead users to a payment method other than
+  Google Play billing. The Buy Me a Coffee button was removed in 1.0.1 for this reason. Donation
+  links belong in README/external channels only; if in-app tips are ever wanted, use a Google
+  Play Billing one-time product instead. `NoExternalPaymentLinksTest` guards this.
 - `DreamspellData` caches parsed XML and invalidates on locale change — keep that
   intact or translations go stale.
 - `res/` carries redundant AppCompat/Material resources (`abc_*`/`mtrl_*`/`m3_*`).

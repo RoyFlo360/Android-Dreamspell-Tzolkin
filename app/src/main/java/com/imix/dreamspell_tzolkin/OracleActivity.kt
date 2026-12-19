@@ -200,26 +200,6 @@ class OracleActivity : AppCompatActivity() {
             })
         }
         row(R.string.strHelp, R.drawable.ic_more_help) { showSecondary(HelpFragment(), dateDriven = false) }
-        // Buy Me a Coffee — brand-yellow pill; opens the donation page in the browser.
-        container.addView(TextView(this).apply {
-            text = getString(R.string.bmcButton)
-            textSize = 16f
-            setTextColor(0xFF0D0D0D.toInt())
-            setBackgroundResource(R.drawable.bmc_button_bg)
-            setCompoundDrawablesRelativeWithIntrinsicBounds(R.drawable.ic_coffee, 0, 0, 0)
-            compoundDrawablePadding = pad
-            setPadding(pad, pad * 3 / 4, pad, pad * 3 / 4)
-            (layoutParams as? LinearLayout.LayoutParams
-                ?: LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT,
-                    LinearLayout.LayoutParams.WRAP_CONTENT)).also {
-                it.topMargin = pad / 2; it.bottomMargin = pad / 2; layoutParams = it
-            }
-            setOnClickListener {
-                sheet.dismiss()
-                startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW,
-                    android.net.Uri.parse("https://buymeacoffee.com/rodrigoflores")))
-            }
-        })
         row(R.string.kcTitle, R.drawable.ic_more_combinator) { showSecondary(KinCombinatorFragment(), dateDriven = false) }
         row(R.string.strMoonphase, R.drawable.ic_more_moonphase) { showSecondary(MoonPhaseFragment(), dateDriven = true) }
         row(R.string.strThirteenmoon, R.drawable.ic_more_thirteenmoon) { showSecondary(ThirteenMoonFragment(), dateDriven = true) }

@@ -225,7 +225,7 @@ The oracle first shown (Galactic Signature) is always the oracle of today. You c
     <string name="strWavespell">WAVESPELL</string>
     <string name="strWaxingCrescentMoon">Waxing crescent moon</string>
     <string name="strWaxingGibbousMoon">Waxing gibbous moon</string>
-    <string name="strWhatsNewContent">"Version 1.0.0
+    <string name="strWhatsNewContent">"Version 1.0.1
 
 A complete, modern rebuild of the Dreamspell Calendar.
 
